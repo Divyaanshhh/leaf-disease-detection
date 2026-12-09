@@ -1,0 +1,234 @@
+{
+  "modes": {
+    "plain": {
+      "accuracy": 0.5423728813559322,
+      "threshold": 0.61,
+      "answered": 0.5466101694915254,
+      "accuracy_when_answered": 0.7209302325581395
+    },
+    "tta": {
+      "accuracy": 0.559322033898305,
+      "threshold": 0.58,
+      "answered": 0.5847457627118644,
+      "accuracy_when_answered": 0.7391304347826086
+    },
+    "crop": {
+      "accuracy": 0.7372881355932204,
+      "threshold": 0.5,
+      "answered": 0.8940677966101694,
+      "accuracy_when_answered": 0.7772511848341233
+    },
+    "crop_tta": {
+      "accuracy": 0.7415254237288136,
+      "threshold": 0.42,
+      "answered": 0.940677966101695,
+      "accuracy_when_answered": 0.7702702702702703
+    }
+  },
+  "per_class": [
+    {
+      "plant": "Apple",
+      "condition": "Apple scab",
+      "n": 10,
+      "accuracy": 0.4
+    },
+    {
+      "plant": "Apple",
+      "condition": "Cedar apple rust",
+      "n": 10,
+      "accuracy": 0.8
+    },
+    {
+      "plant": "Apple",
+      "condition": "Healthy",
+      "n": 9,
+      "accuracy": 0.8888888888888888
+    },
+    {
+      "plant": "Blueberry",
+      "condition": "Healthy",
+      "n": 11,
+      "accuracy": 0.36363636363636365
+    },
+    {
+      "plant": "Cherry",
+      "condition": "Healthy",
+      "n": 10,
+      "accuracy": 0.4
+    },
+    {
+      "plant": "Corn",
+      "condition": "Cercospora leaf spot gray leaf spot",
+      "n": 4,
+      "accuracy": 0.25
+    },
+    {
+      "plant": "Corn",
+      "condition": "Common rust",
+      "n": 10,
+      "accuracy": 0.9
+    },
+    {
+      "plant": "Corn",
+      "condition": "Northern leaf blight",
+      "n": 12,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "plant": "Grape",
+      "condition": "Black rot",
+      "n": 8,
+      "accuracy": 0.75
+    },
+    {
+      "plant": "Grape",
+      "condition": "Healthy",
+      "n": 12,
+      "accuracy": 0.9166666666666666
+    },
+    {
+      "plant": "Peach",
+      "condition": "Healthy",
+      "n": 9,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "plant": "Bell pepper",
+      "condition": "Bacterial spot",
+      "n": 9,
+      "accuracy": 0.2222222222222222
+    },
+    {
+      "plant": "Bell pepper",
+      "condition": "Healthy",
+      "n": 8,
+      "accuracy": 0.625
+    },
+    {
+      "plant": "Potato",
+      "condition": "Early blight",
+      "n": 8,
+      "accuracy": 0.375
+    },
+    {
+      "plant": "Potato",
+      "condition": "Late blight",
+      "n": 8,
+      "accuracy": 0.375
+    },
+    {
+      "plant": "Raspberry",
+      "condition": "Healthy",
+      "n": 7,
+      "accuracy": 1.0
+    },
+    {
+      "plant": "Soybean",
+      "condition": "Healthy",
+      "n": 8,
+      "accuracy": 0.75
+    },
+    {
+      "plant": "Squash",
+      "condition": "Powdery mildew",
+      "n": 6,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "plant": "Strawberry",
+      "condition": "Healthy",
+      "n": 8,
+      "accuracy": 1.0
+    },
+    {
+      "plant": "Tomato",
+      "condition": "Bacterial spot",
+      "n": 9,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "plant": "Tomato",
+      "condition": "Early blight",
+      "n": 9,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "plant": "Tomato",
+      "condition": "Late blight",
+      "n": 10,
+      "accuracy": 0.3
+    },
+    {
+      "plant": "Tomato",
+      "condition": "Leaf mold",
+      "n": 6,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "plant": "Tomato",
+      "condition": "Septoria leaf spot",
+      "n": 11,
+      "accuracy": 0.45454545454545453
+    },
+    {
+      "plant": "Tomato",
+      "condition": "Tomato yellow leaf curl virus",
+      "n": 6,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "plant": "Tomato",
+      "condition": "Tomato mosaic virus",
+      "n": 10,
+      "accuracy": 0.1
+    },
+    {
+      "plant": "Tomato",
+      "condition": "Healthy",
+      "n": 8,
+      "accuracy": 0.5
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "Corn Northern leaf blight",
+      "predicted": "Corn Cercospora leaf spot gray leaf spot",
+      "count": 6
+    },
+    {
+      "true": "Bell pepper Bacterial spot",
+      "predicted": "Tomato Bacterial spot",
+      "count": 4
+    },
+    {
+      "true": "Tomato Late blight",
+      "predicted": "Potato Late blight",
+      "count": 4
+    },
+    {
+      "true": "Apple Apple scab",
+      "predicted": "Potato Early blight",
+      "count": 3
+    },
+    {
+      "true": "Blueberry Healthy",
+      "predicted": "Soybean Healthy",
+      "count": 3
+    },
+    {
+      "true": "Cherry Healthy",
+      "predicted": "Blueberry Healthy",
+      "count": 3
+    },
+    {
+      "true": "Corn Cercospora leaf spot gray leaf spot",
+      "predicted": "Corn Northern leaf blight",
+      "count": 3
+    },
+    {
+      "true": "Tomato Septoria leaf spot",
+      "predicted": "Tomato Bacterial spot",
+      "count": 3
+    }
+  ]
+}

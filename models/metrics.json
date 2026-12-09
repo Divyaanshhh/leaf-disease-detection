@@ -1,0 +1,44 @@
+{
+  "sizes": {
+    "lab_train": 12369,
+    "lab_val": 1562,
+    "lab_test": 1460,
+    "field_train": 1927,
+    "field_val": 363,
+    "field_test": 236
+  },
+  "lab_only": {
+    "lab": {
+      "accuracy": 0.9808219178082191,
+      "macro_f1": 0.9811195727216203,
+      "n": 1460
+    },
+    "field": {
+      "accuracy": 0.2245762711864407,
+      "macro_f1": 0.22108280416817483,
+      "n": 236
+    }
+  },
+  "field_adapted": {
+    "lab": {
+      "accuracy": 0.9746575342465753,
+      "macro_f1": 0.9761161156165347,
+      "n": 1460
+    },
+    "field": {
+      "accuracy": 0.5423728813559322,
+      "macro_f1": 0.5377336376622208,
+      "n": 236
+    }
+  },
+  "temperature": 1.1000000000000005,
+  "threshold": 0.6100000000000003,
+  "selective_lab": {
+    "answered": 0.9335616438356165,
+    "accuracy_when_answered": 0.9933969185619956
+  },
+  "selective_field": {
+    "answered": 0.5466101694915254,
+    "accuracy_when_answered": 0.7209302325581395
+  }
+}
