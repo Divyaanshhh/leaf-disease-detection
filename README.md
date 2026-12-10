@@ -88,3 +88,6 @@ python -m src.evaluate <cache dir>     # writes models/eval.json (crop filter, p
 - PlantVillage: Hughes and Salathé (2015); copy used from [spMohanty/PlantVillage-Dataset](https://github.com/spMohanty/PlantVillage-Dataset).
 - PlantDoc: Singh et al. (2020), [pratikkayal/PlantDoc-Dataset](https://github.com/pratikkayal/PlantDoc-Dataset), CC BY 4.0. The sample photos come from it.
 - Pretrained weights: timm `mobilenetv3_large_100`.
+
+## License
+Code is MIT licensed (see `LICENSE`). Datasets and sample images keep their own licences, listed above.
